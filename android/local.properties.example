@@ -1,0 +1,10 @@
+# Example local.properties file
+# Copy this to local.properties and update with your values
+
+# Application ID / Bundle Identifier
+# Change this value and run: flutter pub run update_bundle_id
+app.bundleId=com.example.basic_mobile
+
+# App Name
+app.name=Basic Mobile
+
